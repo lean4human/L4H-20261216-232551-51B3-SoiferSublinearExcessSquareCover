@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51B3-SoiferSublinearExcessSquareCover",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42",
+      "source": {
+        "revision": "61f03bd92b7323044479fb089f40d4d847528e4d",
+        "path": "README.md",
+        "sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, upper bound",
+        "prior_credit": "Alexander Soifer derives this upper bound by covering the two arms left outside a square grid."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\delta>0$ and all sufficiently large integers $n$, some square of side $L>n$ can be covered with at most $n^2+\\delta n$ unit squares.",
+          "title": "Sublinear excess in covering a square",
+          "value": "The number of extra unit squares can grow more slowly than any positive multiple of the side."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\delta>0$ 和所有充分大的整数 $n$，存在边长 $L>n$ 的正方形，至多用 $n^2+\\delta n$ 个单位正方形即可覆盖。",
+          "title": "正方形覆盖所需额外块数的次线性上界",
+          "value": "所需的额外块数最终小于边长的任意正常数倍。"
+        }
+      }
+    }
+  }
 }
