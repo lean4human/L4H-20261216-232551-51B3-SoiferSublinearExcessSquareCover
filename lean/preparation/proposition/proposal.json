@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "o(1)n+O(1)",
+      "id": "rate",
+      "lean_fragment": "∀ δ : ℝ, 0 < δ → ∃ N : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "asymptotic",
+      "id": "limit",
+      "lean_fragment": "∀ n : ℕ, N ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "upper bound",
+      "id": "upper",
+      "lean_fragment": "(m : ℝ) ≤ (n : ℝ) ^ 2 + δ * n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n+\\epsilon",
+      "id": "side",
+      "lean_fragment": "(n : ℝ) < L",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unit squares",
+      "id": "tiles",
+      "lean_fragment": "c i ^ 2 + s i ^ 2 = 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-61f03bd92b7323044479fb089f40d4d847528e4d",
+  "reading": {
+    "en": {
+      "contribution": "The number of extra unit squares can grow more slowly than any positive multiple of the side.",
+      "credit": "Alexander Soifer derives this upper bound by covering the two arms left outside a square grid.",
+      "motivation": "An aligned grid needs a full extra row and column. Rotations reduce this cost.",
+      "statement": "For every real $\\delta>0$ and all sufficiently large integers $n$, some square of side $L>n$ can be covered with at most $n^2+\\delta n$ unit squares.",
+      "title": "Sublinear excess in covering a square"
+    },
+    "zh": {
+      "contribution": "所需的额外块数最终小于边长的任意正常数倍。",
+      "credit": "Alexander Soifer 先铺方格，再覆盖余下的两条带状区域，由此得到上界。",
+      "motivation": "平行铺法要多加一整行和一整列。旋转可以减少额外块数。",
+      "statement": "对每个实数 $\\delta>0$ 和所有充分大的整数 $n$，存在边长 $L>n$ 的正方形，至多用 $n^2+\\delta n$ 个单位正方形即可覆盖。",
+      "title": "正方形覆盖所需额外块数的次线性上界"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-232551-51B3-SoiferSublinearExcessSquareCover",
+  "review_scope": {
+    "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+    "correspondence": {
+      "conclusion": "A cover with an integer count bounded above by the indicated real number exists for every sufficiently large order.",
+      "correspondence": "Divide the excess by n. Both a vanishing coefficient and a bounded term divided by n tend to zero. Conversely the positive part of the normalized excess may be used as the vanishing coefficient.",
+      "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+      "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+      "reviewer": "site-review-KVZ6EzLh3q17reejsL4YmOWjZbStc4HWVEa3vFPlSzA",
+      "scope": "Only an upper bound. The surplus in side length may shrink with the order.",
+      "source_statement": "For every real $\\delta>0$ and all sufficiently large integers $n$, some square of side $L>n$ can be covered with at most $n^2+\\delta n$ unit squares."
+    },
+    "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+    "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+    "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+    "preparer": "site-publication-61f03bd92b7323044479fb089f40d4d847528e4d",
+    "reviewer": "site-review-KVZ6EzLh3q17reejsL4YmOWjZbStc4HWVEa3vFPlSzA",
+    "source_sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
+    "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alexander Soifer"
+    ],
+    "locator": "Open Problem Garden, node 37327, Discussion, upper bound",
+    "path": "README.md",
+    "prior_credit": "Alexander Soifer derives this upper bound by covering the two arms left outside a square grid.",
+    "revision": "61f03bd92b7323044479fb089f40d4d847528e4d",
+    "sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4"
+  },
+  "source_digest": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
+  "sources": {
+    "README.md": {
+      "sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\n\ndef insideUnit37327 (a b c s x y : ℝ) : Prop :=\n  |c * (x - a) + s * (y - b)| ≤ 1 / 2 ∧\n  |c * (y - b) - s * (x - a)| ≤ 1 / 2\n\ndef cover37327 (m : ℕ) (L : ℝ) (a b c s : Fin m → ℝ) : Prop :=\n  (∀ i, c i ^ 2 + s i ^ 2 = 1) ∧\n  ∀ x y : ℝ, 0 ≤ x → x ≤ L → 0 ≤ y → y ≤ L →\n    ∃ i : Fin m, insideUnit37327 (a i) (b i) (c i) (s i) x y\n\ndef canCover37327 (n m : ℕ) : Prop :=\n  ∃ L : ℝ, (n : ℝ) < L ∧ ∃ a b c s : Fin m → ℝ, cover37327 m L a b c s\n\ndef wishpool_target_prop : Prop :=\n  ∀ δ : ℝ, 0 < δ → ∃ N : ℕ, ∀ n : ℕ, N ≤ n →\n    ∃ m : ℕ, canCover37327 n m ∧ (m : ℝ) ≤ (n : ℝ) ^ 2 + δ * n",
+    "state": "preparing",
+    "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42"
+  },
+  "target_id": "proposition"
+}
