@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero tolerance would violate area and is excluded.",
+      "clause": "rate",
+      "conclusion": "The tolerance can be arbitrarily small but remains positive.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The tolerance can be arbitrarily small but remains positive.",
+      "dependencies": "Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A grid of the next integer side witnesses finite feasible counts at every order.",
+      "quantifiers": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The tolerance can be arbitrarily small but remains positive.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero tolerance would violate area and is excluded.",
+      "clause": "limit",
+      "conclusion": "All orders beyond the chosen threshold are included.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. All orders beyond the chosen threshold are included.",
+      "dependencies": "Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A grid of the next integer side witnesses finite feasible counts at every order.",
+      "quantifiers": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. All orders beyond the chosen threshold are included.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero tolerance would violate area and is excluded.",
+      "clause": "upper",
+      "conclusion": "The existence assertion supplies a cover at the claimed upper count.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The existence assertion supplies a cover at the claimed upper count.",
+      "dependencies": "Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A grid of the next integer side witnesses finite feasible counts at every order.",
+      "quantifiers": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The existence assertion supplies a cover at the claimed upper count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero tolerance would violate area and is excluded.",
+      "clause": "side",
+      "conclusion": "The selected real side length strictly exceeds the integer order.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The selected real side length strictly exceeds the integer order.",
+      "dependencies": "Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A grid of the next integer side witnesses finite feasible counts at every order.",
+      "quantifiers": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The selected real side length strictly exceeds the integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero tolerance would violate area and is excluded.",
+      "clause": "tiles",
+      "conclusion": "Each pair of direction coordinates has squared norm one.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Each pair of direction coordinates has squared norm one.",
+      "dependencies": "Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "A grid of the next integer side witnesses finite feasible counts at every order.",
+      "quantifiers": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Each pair of direction coordinates has squared norm one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d712a0cb2356d5fb33a72274524b96b15e3e4d5d62764c913991cad1523fb18a",
+  "repository": "lean4human/L4H-20261216-232551-51B3-SoiferSublinearExcessSquareCover",
+  "reviewer_operation": "site-review-KVZ6EzLh3q17reejsL4YmOWjZbStc4HWVEa3vFPlSzA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each positive tolerance determines a threshold applying to every larger order. The side may vary with the order. Soifer page 382 gives a sublinear term plus a bounded term. Each absorbs at most half the linear tolerance eventually. Zero tolerance would violate area and is excluded.",
+  "source_digest": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
+  "target_id": "proposition"
+}
