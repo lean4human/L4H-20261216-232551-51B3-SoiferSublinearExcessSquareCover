@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42",
-      "source": {
-        "revision": "61f03bd92b7323044479fb089f40d4d847528e4d",
-        "path": "README.md",
-        "sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
-        "authors": [
-          "Alexander Soifer"
-        ],
-        "locator": "Open Problem Garden, node 37327, Discussion, upper bound",
-        "prior_credit": "Alexander Soifer derives this upper bound by covering the two arms left outside a square grid."
-      },
       "reading": {
         "en": {
           "statement": "For every real $\\delta>0$ and all sufficiently large integers $n$, some square of side $L>n$ can be covered with at most $n^2+\\delta n$ unit squares.",
@@ -35,7 +23,43 @@
           "title": "正方形覆盖所需额外块数的次线性上界",
           "value": "所需的额外块数最终小于边长的任意正常数倍。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+        "correspondence": {
+          "conclusion": "A cover with an integer count bounded above by the indicated real number exists for every sufficiently large order.",
+          "correspondence": "Divide the excess by n. Both a vanishing coefficient and a bounded term divided by n tend to zero. Conversely the positive part of the normalized excess may be used as the vanishing coefficient.",
+          "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+          "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+          "reviewer": "site-review-KVZ6EzLh3q17reejsL4YmOWjZbStc4HWVEa3vFPlSzA",
+          "scope": "Only an upper bound. The surplus in side length may shrink with the order.",
+          "source_statement": "For every real $\\delta>0$ and all sufficiently large integers $n$, some square of side $L>n$ can be covered with at most $n^2+\\delta n$ unit squares."
+        },
+        "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+        "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "501b7a142447e176cb13a696453b2d1137d3d4cd6ceb6dea05bb562a38da8478",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d712a0cb2356d5fb33a72274524b96b15e3e4d5d62764c913991cad1523fb18a"
+        },
+        "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+        "preparer": "site-publication-61f03bd92b7323044479fb089f40d4d847528e4d",
+        "reviewer": "site-review-KVZ6EzLh3q17reejsL4YmOWjZbStc4HWVEa3vFPlSzA",
+        "source_sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4",
+        "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42"
+      },
+      "source": {
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, upper bound",
+        "path": "README.md",
+        "prior_credit": "Alexander Soifer derives this upper bound by covering the two arms left outside a square grid.",
+        "revision": "61f03bd92b7323044479fb089f40d4d847528e4d",
+        "sha256": "3d421c570536731823ed72e08aabb8460fd967de599b6e374c803435ce38a0d4"
+      },
+      "state": "ready",
+      "target_digest": "6c6e0c54c2259a537777de853befe47be235b84d0f2f4015ceeffe2ceb539d42"
     }
   }
 }
